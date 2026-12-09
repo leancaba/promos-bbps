@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T15:34:49.497Z",
+  "updatedAt": "2026-12-09T15:34:55.182Z",
   "banner": {
     "desktop": "uploads/promos/grafica-desktop-mwnrhp6813b.webp",
     "mobile": "uploads/promos/grafica-mobile-mwnrhufd3el.webp"
@@ -995,7 +995,7 @@
       "rubro": "Entretenimiento",
       "logo": "uploads/logos/cinemacenter-mwbmaycp.png",
       "logoUrl": "",
-      "oculto": false,
+      "oculto": true,
       "promos": [
         {
           "titulo": "Viernes: 4x2 en entradas para todas las funciones",
