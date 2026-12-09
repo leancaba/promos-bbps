@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T15:40:47.243Z",
+  "updatedAt": "2026-12-09T15:40:52.984Z",
   "banner": {
     "desktop": "uploads/promos/grafica-desktop-mwnrhp6813b.webp",
     "mobile": "uploads/promos/grafica-mobile-mwnrhufd3el.webp"
@@ -492,7 +492,7 @@
       "rubro": "Moda Mujer, Moda Hombre",
       "logo": "uploads/logos/levi-s-mwbmam9f.png",
       "logoUrl": "",
-      "oculto": false,
+      "oculto": true,
       "promos": [
         {
           "titulo": "TARJETA BBPS",
