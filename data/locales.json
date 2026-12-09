@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T15:41:35.247Z",
+  "updatedAt": "2026-12-09T15:41:41.569Z",
   "banner": {
     "desktop": "uploads/promos/grafica-desktop-mwnrhp6813b.webp",
     "mobile": "uploads/promos/grafica-mobile-mwnrhufd3el.webp"
@@ -950,7 +950,7 @@
       "rubro": "Joyería",
       "logo": "uploads/logos/joyeria-santarelli-mwbmaycp.png",
       "logoUrl": "",
-      "oculto": false,
+      "oculto": true,
       "promos": [
         {
           "titulo": "hasta 30% de descuento en marcas seleccionadas de relojería",
