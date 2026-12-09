@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T15:39:37.970Z",
+  "updatedAt": "2026-12-09T15:39:43.191Z",
   "banner": {
     "desktop": "uploads/promos/grafica-desktop-mwnrhp6813b.webp",
     "mobile": "uploads/promos/grafica-mobile-mwnrhufd3el.webp"
@@ -932,7 +932,7 @@
       "rubro": "Otros",
       "logo": "uploads/logos/optica-ventura-mwbmaycp.png",
       "logoUrl": "",
-      "oculto": false,
+      "oculto": true,
       "promos": [
         {
           "titulo": "TARJETA BBPS",
