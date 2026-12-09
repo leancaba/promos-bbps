@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T15:33:56.521Z",
+  "updatedAt": "2026-12-09T15:34:01.753Z",
   "banner": {
     "desktop": "uploads/promos/grafica-desktop-mwnrhp6813b.webp",
     "mobile": "uploads/promos/grafica-mobile-mwnrhufd3el.webp"
@@ -156,7 +156,7 @@
       "rubro": "Niños",
       "logo": "uploads/logos/arturito-mwbmaal8.png",
       "logoUrl": "",
-      "oculto": false,
+      "oculto": true,
       "promos": [
         {
           "titulo": "PERCHERITO FELIZ",
