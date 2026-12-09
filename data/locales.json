@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T15:37:34.163Z",
+  "updatedAt": "2026-12-09T15:37:40.534Z",
   "banner": {
     "desktop": "uploads/promos/grafica-desktop-mwnrhp6813b.webp",
     "mobile": "uploads/promos/grafica-mobile-mwnrhufd3el.webp"
@@ -669,7 +669,7 @@
       "rubro": "Gastronomía",
       "logo": "uploads/logos/terra-pizzas-mwbmartv.png",
       "logoUrl": "",
-      "oculto": false,
+      "oculto": true,
       "promos": [
         {
           "titulo": "10% de descuento en PIZZAS",
