@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T15:35:55.586Z",
+  "updatedAt": "2026-12-09T15:36:01.554Z",
   "banner": {
     "desktop": "uploads/promos/grafica-desktop-mwnrhp6813b.webp",
     "mobile": "uploads/promos/grafica-mobile-mwnrhufd3el.webp"
@@ -384,7 +384,7 @@
       "rubro": "Zapaterías y Marroquinerías",
       "logo": "uploads/logos/grimoldi-mwbmagwu.png",
       "logoUrl": "",
-      "oculto": false,
+      "oculto": true,
       "promos": [
         {
           "titulo": "tarjeta bbps",
