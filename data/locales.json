@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T15:36:46.807Z",
+  "updatedAt": "2026-12-09T15:36:59.602Z",
   "banner": {
     "desktop": "uploads/promos/grafica-desktop-mwnrhp6813b.webp",
     "mobile": "uploads/promos/grafica-mobile-mwnrhufd3el.webp"
@@ -1280,7 +1280,7 @@
       "rubro": "Moda Mujer",
       "logo": "uploads/logos/isadora-mwbmb9xe.png",
       "logoUrl": "",
-      "oculto": false,
+      "oculto": true,
       "promos": [
         {
           "titulo": "Viernes: 3x2 en accesorios de cosmética",
