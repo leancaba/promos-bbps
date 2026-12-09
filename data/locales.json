@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T15:41:21.501Z",
+  "updatedAt": "2026-12-09T15:41:26.832Z",
   "banner": {
     "desktop": "uploads/promos/grafica-desktop-mwnrhp6813b.webp",
     "mobile": "uploads/promos/grafica-mobile-mwnrhufd3el.webp"
@@ -33,7 +33,7 @@
       "rubro": "Gastronomía",
       "logo": "uploads/logos/jumbalay-mwbmaal8.png",
       "logoUrl": "",
-      "oculto": false,
+      "oculto": true,
       "promos": [
         {
           "titulo": "TARJETA BBPS",
