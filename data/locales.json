@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T15:49:10.488Z",
+  "updatedAt": "2026-12-09T15:54:15.316Z",
   "banner": {
     "desktop": "uploads/promos/grafica-desktop-mxgauybxktj.webp",
     "mobile": "uploads/promos/grafica-mobile-mxgawmv2p8g.webp"
@@ -1543,7 +1543,7 @@
       "id": "dia-1-mxgap",
       "nombre": "Dia 1",
       "rubro": "Ganadores",
-      "logo": "",
+      "logo": "uploads/logos/dia-1-mxgb366x4od.webp",
       "logoUrl": "",
       "oculto": false,
       "promos": [
