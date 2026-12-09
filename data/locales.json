@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T15:36:24.763Z",
+  "updatedAt": "2026-12-09T15:36:40.118Z",
   "banner": {
     "desktop": "uploads/promos/grafica-desktop-mwnrhp6813b.webp",
     "mobile": "uploads/promos/grafica-mobile-mwnrhufd3el.webp"
@@ -1172,7 +1172,7 @@
       "rubro": "Niños",
       "logo": "uploads/logos/grisino-mwbmb3rs.png",
       "logoUrl": "",
-      "oculto": false,
+      "oculto": true,
       "promos": [
         {
           "titulo": "TARJETA BBPS",
