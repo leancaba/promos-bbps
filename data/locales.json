@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T15:35:32.113Z",
+  "updatedAt": "2026-12-09T15:35:44.701Z",
   "banner": {
     "desktop": "uploads/promos/grafica-desktop-mwnrhp6813b.webp",
     "mobile": "uploads/promos/grafica-mobile-mwnrhufd3el.webp"
@@ -11,7 +11,7 @@
       "rubro": "Moda Mujer",
       "logo": "uploads/logos/eva-miller-mwbmaal8.png",
       "logoUrl": "",
-      "oculto": false,
+      "oculto": true,
       "promos": [
         {
           "titulo": "tarjeta bbps",
