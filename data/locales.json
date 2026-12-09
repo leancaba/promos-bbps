@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T15:40:58.245Z",
+  "updatedAt": "2026-12-09T15:41:04.309Z",
   "banner": {
     "desktop": "uploads/promos/grafica-desktop-mwnrhp6813b.webp",
     "mobile": "uploads/promos/grafica-mobile-mwnrhufd3el.webp"
@@ -1104,7 +1104,7 @@
       "rubro": "Moda Mujer",
       "logo": "uploads/logos/legacy-mwbmb3rs.png",
       "logoUrl": "",
-      "oculto": false,
+      "oculto": true,
       "promos": [
         {
           "titulo": "TARJETA BBPS",
