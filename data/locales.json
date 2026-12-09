@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T15:39:32.505Z",
+  "updatedAt": "2026-12-09T15:39:37.970Z",
   "banner": {
     "desktop": "uploads/promos/grafica-desktop-mwnrhp6813b.webp",
     "mobile": "uploads/promos/grafica-mobile-mwnrhufd3el.webp"
@@ -869,7 +869,7 @@
       "rubro": "Moda Mujer, Moda Hombre",
       "logo": "uploads/logos/pampero-mwbmaycp.png",
       "logoUrl": "",
-      "oculto": false,
+      "oculto": true,
       "promos": [
         {
           "titulo": "10% de descuento abonando en efectivo o transferencia en compras superiores a $100.000",
