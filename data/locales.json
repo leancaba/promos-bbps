@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T15:41:41.569Z",
+  "updatedAt": "2026-12-09T15:43:53.337Z",
   "banner": {
     "desktop": "uploads/promos/grafica-desktop-mwnrhp6813b.webp",
     "mobile": "uploads/promos/grafica-mobile-mwnrhufd3el.webp"
@@ -1536,6 +1536,28 @@
         {
           "titulo": "tarjeta bbps",
           "descripcion": "20% reintegro + 3 cuotas sin interés"
+        }
+      ]
+    },
+    {
+      "id": "dia-1-mxgap",
+      "nombre": "Dia 1",
+      "rubro": "Ganadores",
+      "logo": "",
+      "logoUrl": "",
+      "oculto": false,
+      "promos": [
+        {
+          "titulo": "Beloqui, juan carlos",
+          "descripcion": ""
+        },
+        {
+          "titulo": "siri, natalia",
+          "descripcion": ""
+        },
+        {
+          "titulo": "paolucci, elizabeth",
+          "descripcion": ""
         }
       ]
     }
