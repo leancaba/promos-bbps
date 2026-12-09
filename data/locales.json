@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T15:40:24.866Z",
+  "updatedAt": "2026-12-09T15:40:31.655Z",
   "banner": {
     "desktop": "uploads/promos/grafica-desktop-mwnrhp6813b.webp",
     "mobile": "uploads/promos/grafica-mobile-mwnrhufd3el.webp"
@@ -346,7 +346,7 @@
       "rubro": "Gastronomía",
       "logo": "uploads/logos/madison-brew-station-mwbmagwu.png",
       "logoUrl": "",
-      "oculto": false,
+      "oculto": true,
       "promos": [
         {
           "titulo": "15% off en Waffles Café con leche + alfajor a elección $10000",
