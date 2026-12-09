@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T15:38:29.108Z",
+  "updatedAt": "2026-12-09T15:38:34.062Z",
   "banner": {
     "desktop": "uploads/promos/grafica-desktop-mwnrhp6813b.webp",
     "mobile": "uploads/promos/grafica-mobile-mwnrhufd3el.webp"
@@ -710,7 +710,7 @@
       "rubro": "Deporte Outdoor",
       "logo": "uploads/logos/septimo-mwbmartv.png",
       "logoUrl": "",
-      "oculto": false,
+      "oculto": true,
       "promos": [
         {
           "titulo": "TARJETA BBPS",
