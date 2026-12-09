@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T15:39:53.942Z",
+  "updatedAt": "2026-12-09T15:39:59.114Z",
   "banner": {
     "desktop": "uploads/promos/grafica-desktop-mwnrhp6813b.webp",
     "mobile": "uploads/promos/grafica-mobile-mwnrhufd3el.webp"
@@ -972,7 +972,7 @@
       "rubro": "Entretenimiento",
       "logo": "uploads/logos/modde-gaming-mwbmaycp.png",
       "logoUrl": "",
-      "oculto": false,
+      "oculto": true,
       "promos": [
         {
           "titulo": "30% de descuento en gaming y en accesorios de video juego",
