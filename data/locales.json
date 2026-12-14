@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T19:33:51.672Z",
+  "updatedAt": "2026-12-14T19:34:57.016Z",
   "banner": {
     "desktop": "uploads/promos/grafica-desktop-mxgauybxktj.webp",
     "mobile": "uploads/promos/grafica-mobile-mxgawmv2p8g.webp"
@@ -1612,7 +1612,20 @@
       "logo": "",
       "logoUrl": "",
       "oculto": false,
-      "promos": []
+      "promos": [
+        {
+          "titulo": "JOHANA BAUMGRATZ",
+          "descripcion": ""
+        },
+        {
+          "titulo": "HECTOR HAURE",
+          "descripcion": ""
+        },
+        {
+          "titulo": "GLADYS MABEL HESS",
+          "descripcion": ""
+        }
+      ]
     },
     {
       "id": "dia-5-mxno3",
