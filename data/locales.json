@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T15:44:16.733Z",
+  "updatedAt": "2026-12-14T19:31:35.068Z",
   "banner": {
     "desktop": "uploads/promos/grafica-desktop-mxgauybxktj.webp",
     "mobile": "uploads/promos/grafica-mobile-mxgawmv2p8g.webp"
@@ -1582,6 +1582,15 @@
           "descripcion": ""
         }
       ]
+    },
+    {
+      "id": "dia-3-mxno2",
+      "nombre": "DÍA 3",
+      "rubro": "Ganadores",
+      "logo": "uploads/logos/dia-3-mxno2wk3bos.webp",
+      "logoUrl": "",
+      "oculto": false,
+      "promos": []
     }
   ]
 }
