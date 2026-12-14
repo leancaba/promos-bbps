@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T19:40:17.283Z",
+  "updatedAt": "2026-12-14T19:41:41.524Z",
   "banner": {
     "desktop": "uploads/promos/grafica-desktop-mxgauybxktj.webp",
     "mobile": "uploads/promos/grafica-mobile-mxgawmv2p8g.webp"
@@ -1656,7 +1656,20 @@
       "logo": "uploads/logos/dia-6-mxnoe3sod9a.webp",
       "logoUrl": "",
       "oculto": false,
-      "promos": []
+      "promos": [
+        {
+          "titulo": "OSCAR DANIEL GUIDI",
+          "descripcion": ""
+        },
+        {
+          "titulo": "MARIO HUMBERTO FLORES",
+          "descripcion": ""
+        },
+        {
+          "titulo": "ALEJANDRO TRECH",
+          "descripcion": ""
+        }
+      ]
     }
   ]
 }
