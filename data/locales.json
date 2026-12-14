@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T19:34:57.016Z",
+  "updatedAt": "2026-12-14T19:35:36.387Z",
   "banner": {
     "desktop": "uploads/promos/grafica-desktop-mxgauybxktj.webp",
     "mobile": "uploads/promos/grafica-mobile-mxgawmv2p8g.webp"
@@ -1634,7 +1634,20 @@
       "logo": "",
       "logoUrl": "",
       "oculto": false,
-      "promos": []
+      "promos": [
+        {
+          "titulo": "MARIA BELEN PAREDES",
+          "descripcion": ""
+        },
+        {
+          "titulo": "CLAUDIA DE ABREU",
+          "descripcion": ""
+        },
+        {
+          "titulo": "MARIA DEL CARMEN CONCA",
+          "descripcion": ""
+        }
+      ]
     },
     {
       "id": "dia-6-mxno4",
