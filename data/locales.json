@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T14:12:39.902Z",
+  "updatedAt": "2026-12-16T15:34:03.348Z",
   "banner": {
     "desktop": "uploads/promos/grafica-desktop-mxgauybxktj.webp",
     "mobile": "uploads/promos/grafica-mobile-mxgawmv2p8g.webp"
@@ -1700,7 +1700,20 @@
       "logo": "uploads/logos/dia-8-mxq7k2fct78.webp",
       "logoUrl": "",
       "oculto": false,
-      "promos": []
+      "promos": [
+        {
+          "titulo": "maria celia bertacco",
+          "descripcion": ""
+        },
+        {
+          "titulo": "jorgelina herrera",
+          "descripcion": ""
+        },
+        {
+          "titulo": "elsa martinez",
+          "descripcion": ""
+        }
+      ]
     }
   ]
 }
