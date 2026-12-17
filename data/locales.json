@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T15:34:03.348Z",
+  "updatedAt": "2026-12-17T15:35:43.610Z",
   "banner": {
     "desktop": "uploads/promos/grafica-desktop-mxgauybxktj.webp",
     "mobile": "uploads/promos/grafica-mobile-mxgawmv2p8g.webp"
@@ -1711,6 +1711,28 @@
         },
         {
           "titulo": "elsa martinez",
+          "descripcion": ""
+        }
+      ]
+    },
+    {
+      "id": "dia-9-17-12-mxrpz",
+      "nombre": "DÍA 9 - 17/12",
+      "rubro": "Ganadores",
+      "logo": "",
+      "logoUrl": "",
+      "oculto": false,
+      "promos": [
+        {
+          "titulo": "TRIANA PICABEA",
+          "descripcion": ""
+        },
+        {
+          "titulo": "MAIRA ALEMAÑY",
+          "descripcion": ""
+        },
+        {
+          "titulo": "MARIA LAURA CHARAIA",
           "descripcion": ""
         }
       ]
