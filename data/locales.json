@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T15:38:19.553Z",
+  "updatedAt": "2026-12-17T15:38:56.249Z",
   "banner": {
     "desktop": "uploads/promos/grafica-desktop-mxgauybxktj.webp",
     "mobile": "uploads/promos/grafica-mobile-mxgawmv2p8g.webp"
@@ -1719,7 +1719,7 @@
       "id": "dia-9-17-12-mxrpz",
       "nombre": "DÍA 9 - 16/12",
       "rubro": "Ganadores",
-      "logo": "",
+      "logo": "uploads/logos/dia-9-16-12-mxrq37padpx.webp",
       "logoUrl": "",
       "oculto": false,
       "promos": [
