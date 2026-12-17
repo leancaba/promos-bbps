@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T15:36:31.943Z",
+  "updatedAt": "2026-12-17T15:36:37.875Z",
   "banner": {
     "desktop": "uploads/promos/grafica-desktop-mxgauybxktj.webp",
     "mobile": "uploads/promos/grafica-mobile-mxgawmv2p8g.webp"
@@ -1721,7 +1721,7 @@
       "rubro": "Ganadores",
       "logo": "",
       "logoUrl": "",
-      "oculto": false,
+      "oculto": true,
       "promos": [
         {
           "titulo": "TRIANA PICABEA",
