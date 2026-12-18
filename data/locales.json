@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T15:38:56.249Z",
+  "updatedAt": "2026-12-18T17:29:42.402Z",
   "banner": {
     "desktop": "uploads/promos/grafica-desktop-mxgauybxktj.webp",
     "mobile": "uploads/promos/grafica-mobile-mxgawmv2p8g.webp"
@@ -1733,6 +1733,28 @@
         },
         {
           "titulo": "MARIA LAURA CHARAIA",
+          "descripcion": ""
+        }
+      ]
+    },
+    {
+      "id": "dia-5-17-12-mxt9h",
+      "nombre": "DÍA 5 - 17/12",
+      "rubro": "Ganadores",
+      "logo": "uploads/logos/dia-5-17-12-mxt9h14c495.webp",
+      "logoUrl": "",
+      "oculto": false,
+      "promos": [
+        {
+          "titulo": "noelia mengatto",
+          "descripcion": ""
+        },
+        {
+          "titulo": "guillermo carbonella",
+          "descripcion": ""
+        },
+        {
+          "titulo": "carlos alberto spolita",
           "descripcion": ""
         }
       ]
