@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T17:29:42.402Z",
+  "updatedAt": "2026-12-19T15:38:29.424Z",
   "banner": {
     "desktop": "uploads/promos/grafica-desktop-mxgauybxktj.webp",
     "mobile": "uploads/promos/grafica-mobile-mxgawmv2p8g.webp"
@@ -1755,6 +1755,28 @@
         },
         {
           "titulo": "carlos alberto spolita",
+          "descripcion": ""
+        }
+      ]
+    },
+    {
+      "id": "dia-10-18-12-mxuky",
+      "nombre": "DÍA 10- 18/12",
+      "rubro": "Ganadores",
+      "logo": "uploads/logos/dia-10-18-12-mxukybbe5gf.webp",
+      "logoUrl": "",
+      "oculto": false,
+      "promos": [
+        {
+          "titulo": "ana ines mezquita",
+          "descripcion": ""
+        },
+        {
+          "titulo": "maria isabel guillen",
+          "descripcion": ""
+        },
+        {
+          "titulo": "karina raptopulos",
           "descripcion": ""
         }
       ]
