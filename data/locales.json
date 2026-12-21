@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T15:38:29.424Z",
+  "updatedAt": "2026-12-21T16:05:03.223Z",
   "banner": {
     "desktop": "uploads/promos/grafica-desktop-mxgauybxktj.webp",
     "mobile": "uploads/promos/grafica-mobile-mxgawmv2p8g.webp"
@@ -1777,6 +1777,28 @@
         },
         {
           "titulo": "karina raptopulos",
+          "descripcion": ""
+        }
+      ]
+    },
+    {
+      "id": "dia-11-19-12-mxxgs",
+      "nombre": "DÍA 11- 19/12",
+      "rubro": "Ganadores",
+      "logo": "uploads/logos/dia-11-19-12-mxxgqvqed7z.webp",
+      "logoUrl": "",
+      "oculto": false,
+      "promos": [
+        {
+          "titulo": "JESICA ALVAREZ",
+          "descripcion": ""
+        },
+        {
+          "titulo": "ANDREA ARMAGNO",
+          "descripcion": ""
+        },
+        {
+          "titulo": "LORENA FERNANDEZ",
           "descripcion": ""
         }
       ]
