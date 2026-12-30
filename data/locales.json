@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T21:25:32.039Z",
+  "updatedAt": "2026-12-30T21:28:54.513Z",
   "banner": {
     "desktop": "uploads/promos/grafica-desktop-mxgauybxktj.webp",
     "mobile": "uploads/promos/grafica-mobile-mxgawmv2p8g.webp"
@@ -1843,6 +1843,28 @@
         },
         {
           "titulo": "ALEXANDRA CONGHOS",
+          "descripcion": ""
+        }
+      ]
+    },
+    {
+      "id": "dia-14-22-12-myanb",
+      "nombre": "DÍA 14 - 22/12",
+      "rubro": "Ganadores",
+      "logo": "uploads/logos/dia-14-22-12-myanai9on18.webp",
+      "logoUrl": "",
+      "oculto": false,
+      "promos": [
+        {
+          "titulo": "ANALIA MOLINI",
+          "descripcion": ""
+        },
+        {
+          "titulo": "PAULA ALONQUEO",
+          "descripcion": ""
+        },
+        {
+          "titulo": "LUCIANA PASCUAL",
           "descripcion": ""
         }
       ]
