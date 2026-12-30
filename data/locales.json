@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T21:29:34.211Z",
+  "updatedAt": "2026-12-30T21:31:57.346Z",
   "banner": {
     "desktop": "uploads/promos/grafica-desktop-mxgauybxktj.webp",
     "mobile": "uploads/promos/grafica-mobile-mxgawmv2p8g.webp"
@@ -1887,6 +1887,28 @@
         },
         {
           "titulo": "MARIA EUGENIA NIETO",
+          "descripcion": ""
+        }
+      ]
+    },
+    {
+      "id": "dia-16-24-12-myanf",
+      "nombre": "DÍA 16 - 24/12",
+      "rubro": "Ganadores",
+      "logo": "uploads/logos/local-myand0fg5y8.webp",
+      "logoUrl": "",
+      "oculto": false,
+      "promos": [
+        {
+          "titulo": "MARTINA CONTRERAS",
+          "descripcion": ""
+        },
+        {
+          "titulo": "JOSE IGNACIO PIANTANIDA",
+          "descripcion": ""
+        },
+        {
+          "titulo": "MARCELA PAZ",
           "descripcion": ""
         }
       ]
